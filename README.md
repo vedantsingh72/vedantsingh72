@@ -1,24 +1,24 @@
 
-<h1 align="center">Vedant Singh</h1>
+<div align="center">
 
-<p align="center">
-  <b>Software Engineer · Backend · Distributed Systems · AI</b>
-</p>
+# VEDANT SINGH
 
-<p align="center">
-  <a href="https://linkedin.com/in/vedantsingh16">LinkedIn</a> /
-  <a href="mailto:vedantsingh0072@gmail.com">Email</a>
-</p>
+**Full-Stack Software Engineer · Backend · Distributed Systems · AI**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/vedantsingh16)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vedantsingh0072@gmail.com)
+
+</div>
 
 ---
 
-### About
+### ABOUT
 
-Computer Science undergraduate at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**. I build full-stack products with a strong focus on backend engineering, distributed systems, and scalable architectures.
+Computer Science undergraduate at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**, focused on building scalable backend systems, distributed architectures, and AI-powered applications.
 
-Currently working on production software at **Delttech, Muscat, Oman**.
+---
 
-### Experience
+### EXPERIENCE
 
 **Full-Stack Developer** — Delttech  
 *Muscat, Oman · Remote · Aug 2026 – Present*
@@ -26,31 +26,100 @@ Currently working on production software at **Delttech, Muscat, Oman**.
 **Software Engineering Intern** — CrackedIn Pvt. Ltd.  
 *Bengaluru, India · Remote · May 2026 – Jul 2026*
 
-### Education
+---
 
-**Rajiv Gandhi Institute of Petroleum Technology**  
-B.Tech in Computer Science & Engineering  
+### EDUCATION
 
-### Technical Skills
+**Rajiv Gandhi Institute of Petroleum Technology**
 
-| Category | Technologies |
-|:--|:--|
-| Languages | C++, JavaScript, TypeScript, SQL |
-| Frontend | React, Next.js, Redux Toolkit, Tailwind CSS, HTML, CSS |
-| Backend | Node.js, Express.js, REST APIs, WebSockets, Microservices, Kafka |
-| Databases | PostgreSQL, MongoDB, Redis, Elasticsearch, Qdrant |
-| ORM | Prisma |
-| AI / LLM | LangChain, LangGraph, RAG, Embeddings, Vector Search, AI Agents |
-| Cloud & Tools | AWS, Docker, Git, GitHub, Linux |
-| Integrations | JWT, OAuth, Razorpay, SendGrid |
+B.Tech · Computer Science & Engineering
 
-### Achievements
-
-- **7th Rank** — HackMatrix 2025, IIT Patna
-- **Semifinalist** — Flipkart Grid 8.0 Hackathon, 2026
+`2024 – 2028`
 
 ---
 
-<p align="center">
-  <sub>Designed to build. Engineered to scale.</sub>
-</p>
+### TECHNOLOGIES
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Messaging**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka)
+
+**Databases & Search**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+
+**AI & Infrastructure**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<sub>Also: Prisma · WebSockets · Microservices · REST APIs · RAG · Embeddings · Vector Search · AI Agents · JWT · OAuth · Razorpay · SendGrid · HTML · CSS</sub>
+
+---
+
+### ACHIEVEMENTS
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 07
+
+**HackMatrix 2025**
+
+7th Rank · IIT Patna
+
+</td>
+<td align="center" width="50%">
+
+### SEMIFINALIST
+
+**Flipkart Grid 8.0**
+
+2026
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### GITHUB ACTIVITY
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedantsingh72&theme=github-compact&hide_border=true&area=true" />
+
+<br/>
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedantsingh72&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/vedantsingh72)
+
+<br/>
+
+<sub>Building software that solves real problems.</sub>
+
+</div>
