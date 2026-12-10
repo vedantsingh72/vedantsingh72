@@ -22,6 +22,7 @@ Currently working on production software at **Delttech, Muscat, Oman**.
 
 **Full-Stack Developer** — Delttech  
 *Muscat, Oman · Remote · Aug 2026 – Present*
+
 **Software Engineering Intern** — CrackedIn Pvt. Ltd.  
 *Bengaluru, India · Remote · May 2026 – Jul 2026*
 
