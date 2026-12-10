@@ -14,7 +14,6 @@
 
 🎓 B.Tech CSE @ **RGIPT**  
 💻 Passionate about **backend systems, real-time applications & scalable architectures**  
-🏆 **Codeforces Rating: 1090+**  
 🚀 Love building **real-world products and developer tools**  
 ⚡ Interested in **system design, distributed systems and WebRTC**
 
@@ -47,19 +46,6 @@
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedantsingh72&theme=tokyo-night"/>
 </p>
-
----
-
-## 🏆 Competitive Programming
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Codeforces-1090+-orange?style=for-the-badge&logo=codeforces"/>
-
-</p>
-
-Codeforces →  
-https://codeforces.com/profile/_Vedant_16_Singh_/.
 
 ---
 
