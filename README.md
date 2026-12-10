@@ -1,68 +1,76 @@
-# 👋 Hi, I'm Vedant Singh
+# Vedant Singh 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Competitive+Programmer;CSE+Student+at+RGIPT;Building+Real+World+Systems;Backend+%7C+Real-time+Applications" />
-</p>
+\<p align="center">   \<a href="[https://linkedin.com/in/vedantsingh16](https://linkedin.com/in/vedantsingh16)">LinkedIn\</a> ·   \<a href="mailto\:vedantsingh0072\@gmail.com">Email\</a> ·   \<a href="[https://github.com/vedantsingh72](https://github.com/vedantsingh72)">GitHub\</a> \</p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=vedantsingh72&label=Profile%20Views&color=blue&style=flat" />
-</p>
+Full-Stack Software Engineer passionate about **Backend Engineering, Distributed Systems, and AI-powered Applications**. Currently building production systems at Delttech.
 
 ---
 
-## 🧠 About Me
+### 💼 Experience
 
-🎓 B.Tech CSE @ **RGIPT**  
-💻 Passionate about **backend systems, real-time applications & scalable architectures**  
-🚀 Love building **real-world products and developer tools**  
-⚡ Interested in **system design, distributed systems and WebRTC**
+**Full-Stack Developer — Delttech**
+Muscat, Oman (Remote) · `Aug 2026 – Present`
 
----
-
-## 🚀 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,docker,git,github,linux,vscode" />
-
-</p>
+**Software Engineering Intern — CrackedIn Pvt. Ltd.**
+Bengaluru, India (Remote) · `May 2026 – Jul 2026`
 
 ---
 
-## 📊 GitHub Stats
+### 🎓 Education
 
-<p align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=vedantsingh72&show_icons=true&theme=tokyonight"/>
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantsingh72&layout=compact&theme=tokyonight"/>
-
-</p>
+**Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**
+B.Tech, Computer Science & Engineering
 
 ---
 
-## 📈 Contribution Graph
+### 🛠️ Tech Stack
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vedantsingh72&theme=tokyo-night"/>
-</p>
+**Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,js,ts,sql](https://skillicons.dev/icons?i=cpp,js,ts,sql)" /> \</p>
+
+**Frontend**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css)" /> \</p>
+
+**Backend & Messaging**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,kafka](https://skillicons.dev/icons?i=nodejs,express,kafka)" /> \</p>
+
+**Databases & Search**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch](https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch)" />   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=flat&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C?style=flat\&logoColor=white)" /> \</p>
+
+**AI & LLM**
+
+`LangChain` · `LangGraph` · `RAG` · `Embeddings` · `Vector Search` · `AI Agents`
+
+**Cloud & Tools**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,linux](https://skillicons.dev/icons?i=docker,aws,git,github,linux)" /> \</p>
+
+**Other Technologies**
+
+`Prisma ORM` · `WebSockets` · `Microservices` · `REST APIs` · `JWT` · `OAuth` · `Razorpay` · `SendGrid`
 
 ---
 
-## 🌐 Connect With Me
+### 🏆 Achievements
 
-<p align="center">
-
-<a href="https://github.com/vedantsingh72">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/vedantsingh16">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-</p>
+- 🥇 **7th Rank** — HackMatrix 2025, IIT Patna
+- 🚀 **Semifinalist** — Flipkart Grid 8.0 Hackathon (2026)
 
 ---
 
-⭐ **Full Stack Developer | Real-time Systems | Competitive Programming**
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="150" src="[https://github-readme-stats.vercel.app/api?username=vedantsingh72&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vedantsingh72\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="150" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vedantsingh72&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vedantsingh72\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building systems. Solving problems. Creating impact. 🚀\</i>
+\</p>
