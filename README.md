@@ -1,213 +1,125 @@
 <!--
-  VEDANT SINGH — GitHub Profile README
-  ──────────────────────────────────────────────────────────────────────────
-  Design notes:
-  • No stats / activity widgets (external services, frequently
-    rate-limited — the usual reason for broken images in profiles).
-  • Tech badges share ONE colour scheme (dark chip, blue icon) instead of
-    each brand's rainbow colours — that's what makes it look designed.
-  • Font colours use mid-tones (#2F81F7 / #6E7781) that stay legible on
-    both GitHub's light and dark themes. Do NOT use near-white text here.
-  • If capsule-render is ever down, delete the two <img> wave lines at the
-    very top and bottom — the page works without them.
+  VEDANT SINGH — GitHub Profile README (v3)
+  Why this version looks different from v2:
+  • NO html tables and NO font styling — GitHub strips font colour/size
+    and renders tables as bordered boxes, which is what looked cheap.
+  • The hero banner is a generated image (name/tagline baked in), so the
+    dark gradient styling cannot be stripped by GitHub's sanitizer.
+  • No stats widgets, no counters, no grades, no GitHub link/button.
+  • skillicons has no sql/qdrant/langchain/langgraph icons (returns a tiny
+    placeholder), so those four are brand-colour pills instead.
 -->
 
+<!-- ══════════════════ HERO ══════════════════ -->
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?style=waving&color=gradient&customColorList=0d1117,0b3d91,1f6feb,58a6ff&height=150&section=header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0d1117,0b2f6b,1f6feb,38bdf8&height=320&section=header&text=VEDANT%20SINGH&fontSize=62&fontAlignY=36&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20Backend%20%C2%B7%20Distributed%20Systems%20%C2%B7%20AI&descAlignY=56&descSize=19&descColor=dbeafe" alt="Vedant Singh — Full-Stack Software Engineer" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack%20Developer%20%40%20Delttech-1F6FEB?style=for-the-badge" alt="Full-Stack Developer @ Delttech" />
+  <img src="https://img.shields.io/badge/B.Tech%20CSE%20%C2%B7%20RGIPT%20'28-0D1117?style=for-the-badge&logoColor=58A6FF" alt="B.Tech CSE, RGIPT '28" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/vedantsingh16"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vedantsingh0072@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><i>Building scalable backend systems, distributed architectures &amp; AI-powered applications.</i></p>
 
 <br/>
 
+<!-- ══════════════════ ABOUT ══════════════════ -->
+## ✦ About
+
+> Computer Science undergraduate at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**, focused on building scalable backend systems, distributed architectures, and AI-powered applications.
+>
+> Currently a **Full-Stack Developer at Delttech** (Muscat, Oman · Remote), working across backend, distributed systems and AI.
+
+<br/>
+
+<!-- ══════════════════ EXPERIENCE ══════════════════ -->
+## ✦ Experience
+
+### ▸ Full-Stack Developer — Delttech
+<sub>Muscat, Oman · Remote</sub>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/Aug%202026%20%E2%80%94%20Present-1F6FEB?style=flat-square" alt="Aug 2026 — Present" />
+
+### ▸ Software Engineering Intern — CrackedIn Pvt. Ltd.
+<sub>Bengaluru, India · Remote</sub>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/May%202026%20%E2%80%94%20Jul%202026-30363D?style=flat-square&logoColor=58A6FF" alt="May 2026 — Jul 2026" />
+
+<br/>
+
+## ✦ Education
+
+### ▸ Rajiv Gandhi Institute of Petroleum Technology
+<sub>B.Tech · Computer Science &amp; Engineering</sub>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/2024%20%E2%80%94%202028-30363D?style=flat-square" alt="2024 — 2028" />
+
+<br/>
+
+<!-- ══════════════════ TECHNOLOGY ══════════════════ -->
+## ✦ Technology
+
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,typescript,javascript&theme=dark" alt="C++, TypeScript, JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark" alt="React, Next.js, Redux Toolkit, Tailwind CSS, HTML, CSS" />
+</p>
+
+<p align="center"><b>Backend &amp; Messaging</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,kafka,prisma&theme=dark" alt="Node.js, Express, Kafka, Prisma" />
+</p>
+
+<p align="center"><b>Databases &amp; Search</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch&theme=dark" alt="PostgreSQL, MongoDB, Redis, Elasticsearch" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" />
+</p>
+
+<p align="center"><b>AI / LLM</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-5B4CAD?style=for-the-badge" alt="LangGraph" />
+</p>
+
+<p align="center"><b>Cloud &amp; Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git&theme=dark" alt="AWS, Docker, Linux, Git" />
+</p>
+
+<p align="center"><sub>REST APIs · WebSockets · Microservices · RAG · Embeddings · Vector Search · AI Agents · JWT · OAuth · Razorpay · SendGrid</sub></p>
+
+<br/>
+
+<!-- ══════════════════ ACHIEVEMENTS ══════════════════ -->
+## ✦ Achievements
+
+### 🥇 HackMatrix 2025 — 7th Rank · IIT Patna
+
+### 🎖️ Flipkart Grid 8.0 — Semifinalist · 2026
+
+<br/>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
 <div align="center">
 
-  <p>
-    <font color="#2F81F7" size="2"><b>R&nbsp;&nbsp;A&nbsp;&nbsp;J&nbsp;&nbsp;I&nbsp;&nbsp;V&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;A&nbsp;&nbsp;N&nbsp;&nbsp;D&nbsp;&nbsp;H&nbsp;&nbsp;I&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;C&nbsp;&nbsp;S&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;0&nbsp;2&nbsp;4&nbsp;—&nbsp;2&nbsp;0&nbsp;2&nbsp;8</b></font>
-  </p>
-
-  # Vedant Singh
+  <b>Building software that solves real problems.</b>
 
   <p>
-    <font color="#2F81F7"><b>Full-Stack Software Engineer</b></font>
-    &nbsp;·&nbsp; Backend
-    &nbsp;·&nbsp; Distributed Systems
-    &nbsp;·&nbsp; AI
-  </p>
-
-  <p>
-    <a href="https://linkedin.com/in/vedantsingh16"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
-    <a href="https://github.com/vedantsingh72"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=58A6FF" alt="GitHub" /></a>
-    <a href="mailto:vedantsingh0072@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
+    <a href="https://linkedin.com/in/vedantsingh16"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-1F6FEB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+    <a href="mailto:vedantsingh0072@gmail.com"><img src="https://img.shields.io/badge/vedantsingh0072%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
   </p>
 
 </div>
 
-<br/>
-
-## <font color="#2F81F7">01</font>&nbsp; About
-
-<table>
-<tr>
-<td width="68%" valign="top">
-
-Computer Science undergraduate at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**, focused on building scalable backend systems, distributed architectures, and AI-powered applications.
-
-</td>
-<td width="32%" valign="top">
-
-<sub><font color="#2F81F7"><b>CURRENTLY</b></font></sub><br/>
-<sub>Full-Stack Developer · Delttech</sub><br/>
-<sub>B.Tech CSE · RGIPT ’28</sub><br/>
-<sub>Backend · Distributed Systems · AI</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## <font color="#2F81F7">02</font>&nbsp; Experience
-
-<table>
-<tr>
-<td width="4%" valign="top"><font color="#2F81F7">●</font></td>
-<td width="66%" valign="top">
-
-<b>Full-Stack Developer</b> — Delttech<br/>
-<sub><font color="#6E7781">Muscat, Oman · Remote</font></sub>
-
-</td>
-<td width="30%" align="right" valign="top"><font color="#2F81F7"><b>Aug 2026 — Present</b></font></td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td width="4%" valign="top"><font color="#2F81F7">●</font></td>
-<td width="66%" valign="top">
-
-<b>Software Engineering Intern</b> — CrackedIn Pvt. Ltd.<br/>
-<sub><font color="#6E7781">Bengaluru, India · Remote</font></sub>
-
-</td>
-<td width="30%" align="right" valign="top"><font color="#2F81F7"><b>May 2026 — Jul 2026</b></font></td>
-</tr>
-</table>
-
-<br/>
-
-### Education
-
-<table>
-<tr>
-<td width="4%" valign="top"><font color="#2F81F7">●</font></td>
-<td width="66%" valign="top">
-
-<b>Rajiv Gandhi Institute of Petroleum Technology</b><br/>
-<sub><font color="#6E7781">B.Tech · Computer Science &amp; Engineering</font></sub>
-
-</td>
-<td width="30%" align="right" valign="top"><font color="#2F81F7"><b>2024 — 2028</b></font></td>
-</tr>
-</table>
-
-<br/>
-
-## <font color="#2F81F7">03</font>&nbsp; Technology
-
-<p>
-  <sub><font color="#6E7781"><b>LANGUAGES</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=58A6FF" alt="C++" />
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=58A6FF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="SQL" />
-</p>
-
-<p>
-  <sub><font color="#6E7781"><b>FRONTEND</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=58A6FF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Redux%20Toolkit-161B22?style=flat-square&logo=redux&logoColor=58A6FF" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=58A6FF" alt="Tailwind CSS" />
-</p>
-
-<p>
-  <sub><font color="#6E7781"><b>BACKEND</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=58A6FF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=58A6FF" alt="Express" />
-  <img src="https://img.shields.io/badge/Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=58A6FF" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Prisma-161B22?style=flat-square" alt="Prisma" />
-</p>
-
-<p>
-  <sub><font color="#6E7781"><b>DATA&nbsp;&amp;&nbsp;SEARCH</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=58A6FF" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=58A6FF" alt="Redis" />
-  <img src="https://img.shields.io/badge/Elasticsearch-161B22?style=flat-square&logo=elasticsearch&logoColor=58A6FF" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/Qdrant-161B22?style=flat-square" alt="Qdrant" />
-</p>
-
-<p>
-  <sub><font color="#6E7781"><b>AI&nbsp;/&nbsp;LLM</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=chainlink&logoColor=58A6FF" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat-square" alt="LangGraph" />
-</p>
-
-<p>
-  <sub><font color="#6E7781"><b>CLOUD&nbsp;&amp;&nbsp;TOOLS</b></font></sub>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazonaws&logoColor=58A6FF" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=58A6FF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=58A6FF" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=58A6FF" alt="GitHub" />
-</p>
-
-<sub><font color="#6E7781">Also — REST APIs · WebSockets · Microservices · RAG · Embeddings · Vector Search · AI Agents · JWT · OAuth · Razorpay · SendGrid · HTML · CSS</font></sub>
-
-<br/>
-<br/>
-
-## <font color="#2F81F7">04</font>&nbsp; Achievements
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<font color="#2F81F7" size="6"><b>07</b></font>
-
-**HackMatrix 2025**
-<sub><font color="#6E7781">7th Rank · IIT Patna</font></sub>
-
-</td>
-<td width="50%" valign="top">
-
-<font color="#2F81F7" size="6"><b>SF</b></font>
-
-**Flipkart Grid 8.0**
-<sub><font color="#6E7781">Semifinalist · 2026</font></sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-<br/>
-
-<div align="center">
-
-  <p><b>Building software that solves real problems.</b></p>
-
-  <p>
-    <a href="https://linkedin.com/in/vedantsingh16"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
-    <a href="mailto:vedantsingh0072@gmail.com"><img src="https://img.shields.io/badge/vedantsingh0072@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
-  </p>
-
-</div>
-
-<br/>
-
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?style=waving&color=gradient&customColorList=58a6ff,1f6feb,0b3d91,0d1117&height=120&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=38bdf8,1f6feb,0b2f6b,0d1117&height=140&section=footer" alt="" />
 </p>
