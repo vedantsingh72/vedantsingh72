@@ -6,7 +6,7 @@ Full-Stack Software Engineer — Backend · Distributed Systems · AI
 
 ## About
 
-Computer Science undergraduate at Rajiv Gandhi Institute of Petroleum Technology (RGIPT), focused on building scalable backend systems, distributed architectures, and AI-powered applications. Currently a Full-Stack Developer at Delttech, working remotely from Muscat, Oman.
+Computer Science undergraduate at Rajiv Gandhi Institute of Petroleum Technology (RGIPT), focused on building scalable backend systems, distributed architectures, and AI-powered applications. Currently a Full-Stack Developer at Delttech, working remotely at Muscat, Oman.
 
 ## Experience
 
